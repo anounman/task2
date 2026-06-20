@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pandas
+openpyxl
+python-dotenv
+langgraph
+langchain
+langchain-google-genai
+deepagents
+markitdown[all]
+pytest
